@@ -1,0 +1,9 @@
+streamlit>=1.36
+transformers>=4.44.0
+accelerate>=0.33.0
+huggingface_hub>=0.24.0
+torch           # install the CUDA/MPS build appropriate for your machine
+safetensors
+sentencepiece   # (needed by many tokenizers; harmless if unused)
+tiktoken        # (some Qwen builds benefit from this; harmless if unused)
+einops          # (some models use it; optional but handy)
